@@ -1,5 +1,15 @@
 ajout d'info
 
-Nous voulons ajouter des données pour avancer dasn notre travail à partir de ce fichier précis
+Nous voulons ajouter des données pour avancer dans notre travail à partir de ce fichier précis
 
 Merci
+EXERCICE : Mes 3 premiers commits
+1.  Dans formation-dev : git init
+2.  Creer un fichier README.md : ecrire Ma formation developpeur web — Adjété Adjei WILSON
+3.  git add . puis git commit -m Debut formation - README initial
+4.  Ajouter ta ville et la date de debut dans README.md
+5.  git commit -m Ajout informations personnelles dans README
+6.  Creer semaine-1/jour2.txt et ecrire un resume de la seance
+7.  git commit -m Notes seance Git - commandes add, commit, log
+8.  Verifier : git log --oneline (doit montrer 3 lignes)
+9. Je vais ajouter une nouvelle ligne pour voire ce qui va se passer
