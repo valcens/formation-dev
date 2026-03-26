@@ -13,3 +13,4 @@ EXERCICE : Mes 3 premiers commits
 7.  git commit -m Notes seance Git - commandes add, commit, log
 8.  Verifier : git log --oneline (doit montrer 3 lignes)
 9. Je vais ajouter une nouvelle ligne pour voire ce qui va se passer
+10. je vaiss voir
